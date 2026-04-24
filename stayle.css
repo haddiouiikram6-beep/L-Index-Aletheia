@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sekuya&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Italianno", cursive; 
+}
+body{ 
+  background-color: #000000;  
+}
+h1{
+    color: #ffffff;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #000000;
+  color: rgb(255, 255, 255);
+}
+
+.logo{
+  font-size: 18px;
+}
+
+.menu-toggle{
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+
+.sidebar{
+  position: fixed;
+  top: 0;
+  right: -100%; 
+  height: 100vh;
+  width: 250px;
+  background: #222;
+  list-style: none;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: right 0.4s ease;
+}
+
+.sidebar a{
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.sidebar.active{
+  right: 0;
+}
+
+@media(min-width: 768px){
+  .menu-toggle{
+    display: none;
+  }
+
+  .sidebar{
+    position: static;
+    height: auto;
+    width: auto;
+    flex-direction: row;
+    background: transparent;
+    padding: 0;
+    gap: 30px;
+    right: 0;
+  }
+}
+.userinput {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #d4af37;
+  color: black;
+  font-size: 14px;
+}
+
+.userinput::placeholder {
+  color: #333;
+}
+
+.buttoninput {
+  display: block;
+  margin: 10px auto;
+  padding: 8px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #d4af37;
+  color: black;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttoninput:hover {
+  background: #b8962e;
+}
+
+.result {
+  margin-top: 15px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.result img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.result::after {
+  content: "Search results";
+  display: block;
+  background: rgb(248, 246, 246);
+  color: #333;
+  text-align: center;
+  padding: 40px 0;
+  border-radius: 15px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+.result {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card p {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.card h4 {
+    text-align: right;
+    color: #555;
+}

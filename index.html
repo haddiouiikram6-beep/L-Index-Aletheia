@@ -4,22 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>L'Index Aletheia</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stayle.css">
 </head>
 <body>
 <header>
-<nav id="menu">
-   <ul>
-  <li><a href="#Home">Home</a></li>
-  <li><a href="#favorite">favorite</a></li>
-  <li><a href="#User">User</a></li>
-  </ul>
-</nav>
+  <nav class="navbar">
+    <h1 class="logo">L'Index Aletheia</h1>
+
+    <button class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </button>
+
+    <ul class="sidebar">
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#favorite">Favorite</a></li>
+      <li><a href="#User">User</a></li>
+    </ul>
+  </nav>
 </header>
 <main>
     <section id="Home">
- <h1>L'Index Aletheia</h1> 
- <h2>Explore the Depth of Thought</h2>  
+ <h1>Explore the Depth of Thought</h1>  
 </section>
 <section>
     <input class="userinput" type="text" placeholder="Author or keyword">
@@ -32,5 +37,6 @@
 </div>
 </section>
 </main>
+<script src="script.js"></script>
 </body>
 </html>
